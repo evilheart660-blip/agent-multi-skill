@@ -5,10 +5,10 @@
 ## Setup
 1. Open the Kaggle import link above and sign in.
 2. In Notebook settings, enable **Internet** and select **GPU accelerator** if your account has it available.
-3. Run the notebook cells from top to bottom.
+3. Run the notebook cells in order. When the **Keep the cloud session active** cell starts, leave it running and keep the Kaggle tab open.
 4. The notebook prints a temporary remote desktop URL and two randomly generated passwords. Keep them private.
 5. Open the URL on your phone, enter the HTTP password, then the VNC password. Use Brave to sign in to CapCut yourself.
-6. Run the WebGL2 check cell and inspect the renderer result.
+6. Run the WebGL2 check cell and inspect the renderer result. Interrupt the keep-alive cell only when finished, then run cleanup.
 
 ## Important limits
 - This is a temporary Kaggle notebook session, not a permanent 24/7 VM. Kaggle can stop idle sessions or impose runtime/accelerator quotas.
