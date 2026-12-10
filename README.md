@@ -1,11 +1,10 @@
-# Agent-Multi-Skill
+# Agent Multi — Multi-Skill AI Agent Framework
 
-**A 31-module capability map that any agent loads ambiently — no invocation phrase, no command, no ceremony.**
+**Agent Multi** (also known as **Agent Multi-Skill**) is an open-source, 31-module capability router for AI agents. It helps an AI agent select relevant skills and tools for a request, act only when a real capability is available, and clearly report what is LIVE, PARTIAL, or PENDING.
 
-Drop one file in. Your agent starts classifying every request against 31 modules, uses the
-tool it actually has, and tells you plainly when one isn't wired up instead of inventing a
-result. Works in Hermes, Claude Code, Codex, Cursor, Gemini CLI, or anything that reads
-`AGENTS.md`.
+If you are searching for an **Agent Multi** framework, a **multi-skill AI agent**, or an **AI agent capability router**, this project provides a portable starting point for Hermes, Claude Code, Codex, Cursor, Gemini CLI, and other tools that read `AGENTS.md`.
+
+Drop one file in. Your agent starts classifying every request against 31 modules, uses the tool it actually has, and tells you plainly when something isn't wired up instead of inventing a result.
 
 ```
 request → classify (1–4 modules) → use the LIVE tool → persist the outcome
