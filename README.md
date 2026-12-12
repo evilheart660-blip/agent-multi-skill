@@ -195,14 +195,3 @@ MIT — see [LICENSE](LICENSE).
 
 Built to be forked. If your host has a tool this file calls PENDING, wire it up and send the
 status change back.
-
-
-## Video-editing specialist extension
-
-This repository also includes a focused automotive-film workflow skill. It is an instruction set and production checklist, not an editor or a bundled installer.
-
-- [Automotive Cinematic Video skill](skills/automotive-cinematic-video/SKILL.md)
-- [Video-editing environment and capability audit](docs/video-editing-audit.md)
-- [Read-only workstation preflight](scripts/preflight.py)
-
-Install the specialist skill separately in a compatible agent host; see [INSTALL.md](INSTALL.md). Keep source footage, licensed LUTs, music, caches and rendered masters outside Git unless their licences and repository policy explicitly allow them.
