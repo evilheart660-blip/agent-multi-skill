@@ -3,7 +3,14 @@ name: Editing workstation preflight
 on:
   push:
     paths:
-      - "scripts/preflight.py"
+      - "scripts/**"
+      - "tests/**"
+      - "references/**"
+      - "skills/**"
+      - "templates/**"
+      - "docs/**"
+      - "README.md"
+      - "INSTALL.md"
       - ".github/workflows/preflight.yml"
   pull_request:
     paths:
