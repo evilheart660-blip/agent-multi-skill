@@ -137,3 +137,4 @@ A module that has no host mapping is PENDING on that host, not broken.
 - `references/31-modules.md` — full verbatim catalog (all 31 rows, user's wording) + status audit.
 - `scripts/modules.py` — print/filter the module table (`modules.py --status LIVE`).
 - `templates/AGENTS.md` — portable always-on block to drop into any repo for non-Hermes agents.
+- `skills/automotive-cinematic-video/SKILL.md` — optional specialist workflow; install separately when doing automotive video work.
