@@ -44,3 +44,16 @@ rm -rf ~/.hermes/skills/autonomous-ai-agents/agent-multi-skill
 ```
 
 Then remove the "Multi-skill routing" block from `~/.hermes/SOUL.md`.
+
+
+## Optional: automotive video-editing skill
+
+The video-editing specialist skill is separate from the 31-module router. On a Hermes-compatible host, install its folder as its own skill:
+
+```bash
+mkdir -p ~/.hermes/skills/automotive-cinematic-video
+cp skills/automotive-cinematic-video/SKILL.md \
+  ~/.hermes/skills/automotive-cinematic-video/SKILL.md
+```
+
+For another agent host, make the skill available in that host's supported skills directory and ensure the agent reads it for automotive video tasks. This copies instructions only; it does not install FFmpeg, Blender, Natron, EffectCraft, DaVinci Resolve, plugins, LUTs or media assets. Run the preflight on the actual editing workstation to inventory available tools.
