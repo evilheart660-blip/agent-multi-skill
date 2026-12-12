@@ -61,8 +61,3 @@ and never ask for a command to enable it.
 - Report blockers plainly instead of substituting a plausible answer.
 - Heavy installs/builds run in a sandbox, not on the primary device.
 - Preserve working code when debugging; change the minimum that fixes the cause.
-
-
-## Specialist workflows
-
-For automotive video editing, read and follow `skills/automotive-cinematic-video/SKILL.md` when that file is present in the project. Treat it as a workflow guide, not proof that editing applications, plugins, LUTs, media or GPU hardware are installed.
