@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Multi</title>
+  <desc id="desc">Abstract connected nodes forming an A-shaped network.</desc>
+  <defs>
+    <linearGradient id="g" x1="32" y1="24" x2="220" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/><stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="#101827"/>
+  <path d="M58 190 128 54l70 136M83 141h90M58 190h140" fill="none" stroke="url(#g)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="128" cy="54" r="15" fill="#F8FAFC"/>
+  <circle cx="58" cy="190" r="15" fill="#A78BFA"/>
+  <circle cx="198" cy="190" r="15" fill="#22D3EE"/>
+  <circle cx="128" cy="141" r="12" fill="#F8FAFC"/>
+</svg>
