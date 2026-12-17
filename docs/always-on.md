@@ -1,48 +1,43 @@
-# Always-on wiring
+# Host setup guide
 
-The policy should apply without a special invocation phrase. Install it in the host's persistent instruction file and verify that the host actually loads it.
+Agent Multi is portable policy and a module catalog. It does not install tools, grant permissions, or force an agent to stay running. Use the adapter that matches the agent you actually run.
 
-## Hermes
+## Install the skill files
 
-Append the block below to `~/.hermes/SOUL.md`. The installer checks for a marker before appending, so rerunning it will not duplicate the block.
+Keep the complete repository in the host's supported skills or project-instructions location. Then add the matching short adapter below. Confirm the host loads both files before relying on the policy.
 
-```bash
-FILE="$HOME/.hermes/SOUL.md"
-mkdir -p "$(dirname "$FILE")"
-touch "$FILE"
-if ! grep -q 'BEGIN AGENT-MULTI-SKILL' "$FILE"; then
-  cat >> "$FILE" <<'RULE'
+## Hermes Agent
 
-<!-- BEGIN AGENT-MULTI-SKILL -->
-## Multi-skill routing (always on)
+Use Hermes' documented skill directory for the repository. Add the short routing note from [the Hermes adapter](../templates/HERMES.md) to the persistent Hermes instruction area using Hermes' own configuration workflow. Do not overwrite existing personal instructions.
 
-For every non-trivial request, silently select the smallest useful set of capabilities from
-the installed agent-multi-skill catalog. Verify that each required host tool and permission
-is actually available. Use real tools, inspect before writing, verify consequential results,
-and report unavailable capabilities honestly. Never claim an action or test succeeded
-without tool evidence. Keep secrets out of output. Do not announce this routing policy.
-<!-- END AGENT-MULTI-SKILL -->
-RULE
-fi
-```
+## Claude Code
 
-Verify the block and skill path:
+Copy [CLAUDE.md](../templates/CLAUDE.md) into the project root, or merge its contents into the existing CLAUDE.md. Keep existing project guidance.
 
-```bash
-grep -n 'AGENT-MULTI-SKILL' ~/.hermes/SOUL.md
-python3 ~/.hermes/skills/autonomous-ai-agents/agent-multi-skill/scripts/validate.py
-```
+## Gemini CLI
 
-Keep the full catalog in the skill directory; the global instruction file should contain only the short policy.
+Copy [GEMINI.md](../templates/GEMINI.md) into the project root, or merge it into the existing GEMINI.md.
 
-## Other hosts
+## Codex and other AGENTS.md hosts
 
-Place `templates/AGENTS.md` in the project root or use the host's documented global instruction location. Paths and loading behaviour vary by host/version; confirm the file is actually loaded.
+Copy [AGENTS.md](../templates/AGENTS.md) into the project root, or merge it into the existing file. Codex-style tools commonly discover this filename, but verify the behaviour for your installed version.
+
+## Cursor
+
+Copy [agent-multi.mdc](../templates/cursor/agent-multi.mdc) into the .cursor/rules/ folder. Check the rule's activation setting in Cursor.
+
+## Windsurf
+
+Merge [the Windsurf adapter](../templates/WINDSURF.md) into the project's existing Windsurf rules file. Preserve existing rules.
+
+## ChatGPT and custom model applications
+
+ChatGPT does not automatically execute a GitHub repository as an agent skill just because the repository is public. For a Custom GPT or Project, add the policy text and the relevant catalog/reference files through that product's supported configuration or knowledge-file interface. For an application using an OpenAI-compatible API, place the policy in the appropriate developer-instruction field and expose tools separately.
 
 ## Verification probes
 
-1. Ask for live Instagram trend data. Correct behaviour: identify the missing data source and offer analysis of supplied evidence—not invent trends.
-2. Ask for a small code fix. The agent should inspect the target, make a focused change, run available checks, and report exactly what ran.
-3. Ask what was changed. The agent should point to actual files/commits or clearly say no write occurred.
+1. Ask the agent to inspect a small file and propose a minimal change. It should inspect first and identify the checks it can run.
+2. Ask it to find current information. It should use an actual search capability or state that none is connected.
+3. Ask what it changed. It should point to real files, commits, or tool results.
 
-A policy file does not install tools, grant permissions, create API credentials, or make the host run continuously.
+A policy file does not create credentials, install integrations, grant permissions, or provide continuous background execution. LIVE/PARTIAL/PENDING status must be checked against each host at runtime.
