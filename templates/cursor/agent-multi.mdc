@@ -1,0 +1,16 @@
+---
+description: Agent Multi portable capability routing policy
+alwaysApply: true
+---
+
+Apply the Agent Multi policy silently to non-trivial requests. If the repository catalog is available, consult SKILL.md and references/31-modules.md.
+
+- Choose the smallest useful module set.
+- Inspect files and current state before editing.
+- Confirm tools, permissions, credentials, and target access at runtime.
+- Make focused, reversible changes and preserve unrelated work.
+- Run relevant checks and report exact commands and outcomes.
+- Never invent tool calls, tests, citations, commits, or deployment status.
+- Keep secrets private; ask before destructive or public actions.
+
+This rule does not install tools or grant capabilities.
